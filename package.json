@@ -1,0 +1,16 @@
+{
+  "name": "get-google-fonts",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.10.0",
+  "dependencies": {
+    "node-fetch": "^3.3.2"
+  },
+  "scripts": {
+    "get-fonts": "node download-googlefonts.mjs"
+  }
+}
